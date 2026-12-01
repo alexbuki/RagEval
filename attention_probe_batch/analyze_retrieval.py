@@ -243,7 +243,7 @@ def main():
     p.add_argument('--inspect-only', action='store_true', help='Validate data structure without running model')
     args = p.parse_args()
     cases, stats = read_cases(args.retrievals, args.gold, args.mode, args.num_cases,
-                              args.chunk_chars, args.max_chunks, args.load_documents)
+                              args.chunk_chars, args.max_chunks, args.reconstruct_documents)
     print('Input audit:', json.dumps(stats, indent=2))
     if args.inspect_only:
         if cases:
